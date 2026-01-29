@@ -1,0 +1,5 @@
+{
+  "name": "Emergency Network Simulator",
+  "description": "An interactive GUI-based tool for simulating and optimizing emergency communication networks using advanced algorithms like Kruskal's, Dijkstra's, and BST rebalancing.",
+  "requestFramePermissions": []
+}
